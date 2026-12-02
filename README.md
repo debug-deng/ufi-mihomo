@@ -2,13 +2,14 @@
 
 # UFI-Mihomo
 
-**给随身 WiFi 装上一个会分流的透明代理**
+**给随身 WiFi 装上一个会分流的透明代理 · 轻量方案**
 
 UFI-TOOLS 插件 · 基于 [mihomo](https://github.com/MetaCubeX/mihomo) 内核
 
 连接热点的所有设备自动走代理，支持按设备指定不同节点。
 
 ![platform](https://img.shields.io/badge/platform-Android%2013%2B%20%C2%B7%20arm64-34A853?style=flat-square&logo=android&logoColor=white)
+![weight](https://img.shields.io/badge/weight-lightweight-22C55E?style=flat-square)
 ![core](https://img.shields.io/badge/core-mihomo%20v1.19.34-FF6B35?style=flat-square)
 ![plugin](https://img.shields.io/badge/plugin-UFI--TOOLS-2EA44F?style=flat-square)
 ![license](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
@@ -35,7 +36,7 @@ UFI-TOOLS 插件 · 基于 [mihomo](https://github.com/MetaCubeX/mihomo) 内核
 
 ## 为什么选它
 
-能翻墙的方案很多。这个项目的取舍只有一条：**把资源占用和配置成本压到最低**。
+能翻墙的方案很多。这个项目的定位很单一：**轻量** —— 把资源占用和配置成本压到最低。
 
 | 对比项 | **UFI-Mihomo** | 功能完整的方案 |
 |---|---|---|
