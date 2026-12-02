@@ -18,6 +18,14 @@ UFI-TOOLS 插件 · 基于 [mihomo](https://github.com/MetaCubeX/mihomo) 内核
 
 </div>
 
+> [!TIP]
+> **一个文件就完成部署**
+>
+> 导入 `Mihomo代理1.0.txt`（**45 KB**）→ 填订阅 → 点「启动」。
+> 设备自己下载 **20 MB** 内核、生成配置、接管热点，全程 3 步。
+>
+> 不用装客户端、不用刷机、不用电脑常开。装完占用：插件 45 KB + 内核 57 MB。
+
 ![界面预览](docs/screenshot.png)
 
 ---
