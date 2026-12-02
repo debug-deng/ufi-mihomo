@@ -1,0 +1,17 @@
+# 本机凭据，绝不入库
+.kano_auth
+
+# 无头浏览器临时数据
+chrome-preview/
+chromeprofile/
+
+# 插件备份
+custom_head.bak
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+.DS_Store
+Thumbs.db

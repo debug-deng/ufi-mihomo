@@ -1,0 +1,18 @@
+# 统一换行符为 LF：shell 脚本用 CRLF 在 Android 上会执行失败
+* text=auto eol=lf
+
+*.sh    text eol=lf
+*.js    text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.txt   text eol=lf
+*.yaml  text eol=lf
+*.yml   text eol=lf
+*.html  text eol=lf
+*.json  text eol=lf
+
+*.png   binary
+*.jpg   binary
+*.zip   binary
+*.gz    binary
+*.mmdb  binary
